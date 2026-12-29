@@ -2,11 +2,13 @@
 
 I participated in the **RE:WIND 2026 college hackathon** with **Team TVA**. We took on [Track 02, the web development challenge](https://github.com/dhanushveerla/rewind-2026#ps-02--taskflow--web-development), to repair a shared task board.
 
+**[Open the fixed board](https://itsyouradi.github.io/taskflow-rewind-2026/)** · [Try the broken original](https://itsyouradi.github.io/taskflow-rewind-2026/original/) · [Read our report](REPORT.md)
+
 When we opened TaskFlow, all three columns showed zero tasks. The API returned 24. We traced the gap to a form ID mismatch that stopped the browser from loading the cards. Once the cards appeared, we could test how the board handled searches, edits and restarts.
 
-This is my public portfolio copy of our team project. [Run it locally](#run-locally) · [Read our report](REPORT.md) · [Explore the tests](tests/)
+Use the **Original** and **Fixed** tabs to compare the two versions. The [GitHub Pages demo](pages/) saves edits in your browser. **Reset demo** restores the 24 sample tasks. To share a board between users, [run the Node.js server](#run-locally).
 
-The fixed app is at the repository root. The [original broken starter](original/) contains the unchanged files from the [organizers’ ZIP](https://github.com/dhanushveerla/rewind-2026/raw/refs/heads/main/02-taskflow-starter.zip). To compare the two versions, start with the [original board code](original/public/app.js) and the [fixed board code](public/app.js).
+The fixed app is at the repository root. The [original starter](original/) contains the unchanged files from the [organizers’ ZIP](https://github.com/dhanushveerla/rewind-2026/raw/refs/heads/main/02-taskflow-starter.zip). Compare the [original board code](original/public/app.js) with the [fixed board code](public/app.js).
 
 ## How we tested the board
 
