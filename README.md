@@ -6,6 +6,8 @@ When we opened TaskFlow, all three columns showed zero tasks. The API returned 2
 
 This is my public portfolio copy of our team project. [Run it locally](#run-locally) · [Read our report](REPORT.md) · [Explore the tests](tests/)
 
+The fixed app is at the repository root. The [original broken starter](original/) contains the unchanged files from the [organizers’ ZIP](https://github.com/dhanushveerla/rewind-2026/raw/refs/heads/main/02-taskflow-starter.zip). To compare the two versions, start with the [original board code](original/public/app.js) and the [fixed board code](public/app.js).
+
 ## How we tested the board
 
 We moved a card from **To do** through **In progress** to **Done**, then checked that it stayed there after a page refresh and a server restart. We also tried moving the same card in two tabs and retrying a save when the browser lost the reply.
