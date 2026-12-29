@@ -1,0 +1,21 @@
+{
+  "name": "taskflow",
+  "version": "1.3.0",
+  "private": true,
+  "description": "TaskFlow team board",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node src/reset.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  }
+}
